@@ -1,4 +1,4 @@
-<a href="https://www.php2rust.io/"><img src="https://raw.githubusercontent.com/php2rust/.github/main/php2rust.svg" alt="php2rust — PHP to Rust" width="360" height="88"></a>
+<a href="https://www.php2rust.io/"><img src="https://raw.githubusercontent.com/php2rust/.github/main/logo.svg" alt="php2rust — PHP to Rust" width="200" height="200"></a>
 
 # Symfony applications, migrated to Rust
 
